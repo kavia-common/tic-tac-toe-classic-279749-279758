@@ -1,0 +1,4 @@
+{
+    "command": "dotnet run --urls \"http://<host>:<port>\"",
+    "working_directory": "/home/kavia/workspace/code-generation/tic-tac-toe-classic-279749-279758/tic_tac_toe_backend"
+}
